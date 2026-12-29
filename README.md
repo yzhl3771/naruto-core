@@ -1,5 +1,7 @@
 # naruto-core
 
+> **ACE Kernel 内核项目 · Telegram 频道：[@ACE3772](https://t.me/ACE3772)**
+
 《火影忍者》手游（`com.tencent.KiHan`）核心数据结构与只读偏移参考（数据版本 5.2）。
 
 ## 目标环境
