@@ -1,0 +1,114 @@
+{
+  "repo": "naruto-core",
+  "app_version": "5.2",
+  "observed_date": "2026-12-18",
+  "game": {
+    "name": "Naruto Mobile",
+    "package": "com.tencent.KiHan",
+    "version": "1.80.80.8",
+    "abi": "arm64-v8a",
+    "runtime": "Unity IL2CPP"
+  },
+  "il2cpp": {
+    "class_table_offset": "0x7A6948",
+    "default_type_count": 21000,
+    "class": {
+      "name": "0x10",
+      "namespace": "0x18",
+      "self": "0x78",
+      "fields": "0x80",
+      "static_fields": "0xB8",
+      "field_entry_size": "0x20",
+      "field_name": "0x00",
+      "field_type": "0x08",
+      "field_parent": "0x10",
+      "field_offset": "0x18",
+      "field_token": "0x1C"
+    },
+    "string": {"length": "0x10", "chars": "0x14"},
+    "array": {"length": "0x18", "data": "0x20"},
+    "list": {"data": "0x10", "count": "0x18"}
+  },
+  "classes": {
+    "engine": "VEngine",
+    "actor": "KHPlayerActor",
+    "transform": "KHTransform",
+    "skill": "SkillModel"
+  },
+  "actor_list": {
+    "engine_static_root": "0xB8",
+    "root_offset_scan": {"start": "0x00", "end": "0xF0", "step": "0x08"},
+    "chain": ["0x10", "0x68", "0xC8", "0x70"],
+    "local_actor": ["root+a3", "0x40"],
+    "list": {"data": "0x10", "count": "0x18"},
+    "data": {"elements": "0x20", "stride": 8, "max_actors": 64}
+  },
+  "actor": {
+    "class_ptr": "0x00",
+    "name": "0x80",
+    "transform": "0x50",
+    "facing": "0x24",
+    "round_id": "0x158",
+    "health_model": "0x278",
+    "skill_container_relative_to_health_model": "0x338",
+    "buffs_container": "0x3B0"
+  },
+  "transform": {
+    "back_pointer": "0x10",
+    "position": "0x80",
+    "position_byte_span": 40,
+    "position_offsets": [0, 16, 32],
+    "q32_divisor": 4294967296
+  },
+  "camera": {
+    "chain": ["0x38", "0x18", "0x38", "0x20", "0x10", "0x98", "0x10"],
+    "matrix": "0x2E4",
+    "matrix_bytes": 64,
+    "matrix_floats": 16,
+    "orthographic_size": "0x438"
+  },
+  "skills": {
+    "health_model": "actor+0x278",
+    "d": "healthModel+0x338",
+    "e": "d+0x18",
+    "count": "e+0x18",
+    "count_type": "int32",
+    "max_skills": 256,
+    "entries_start": "e+0x30",
+    "entry_stride": "0x18",
+    "entry_class": "SkillModel",
+    "skill_id": "skill+0x1C",
+    "start_wrapper": "skill+0x1C0",
+    "total_wrapper": "skill+0x1C8",
+    "clock": "skill+0x108",
+    "current_frame": "clock+0x44",
+    "fps": 30,
+    "slots": {
+      "101": "basic",
+      "201": "skill2",
+      "301": "skill1",
+      "401": "skill3",
+      "501": "secret_scroll",
+      "601": "summon",
+      "801": "ultimate",
+      "901": "substitute"
+    }
+  },
+  "buffs": {
+    "container": "actor+0x3B0",
+    "list": "container+0x38",
+    "count": "list+0x18",
+    "data": "list+0x10",
+    "elements": "data+0x20",
+    "stride": 8,
+    "max_buffs": 64,
+    "entry_id": "entry+0x1C",
+    "entry_remain": "entry+0x20",
+    "seconds_divisor": 11.0
+  },
+  "projection": {
+    "reference_vertical_k": 0.28048,
+    "reference_vertical_b": 0.02528,
+    "note": "see core/telemetry.cpp viewport/project/traceProjection"
+  }
+}

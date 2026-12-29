@@ -1,0 +1,5 @@
+*.log
+*.tmp
+bin/
+build/
+dist/
